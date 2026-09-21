@@ -35,7 +35,7 @@ export function HeroSection() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <motion.div
+            {/* <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
@@ -45,7 +45,7 @@ export function HeroSection() {
               <span className="text-sm text-muted-foreground">
                 Available for new opportunities
               </span>
-            </motion.div>
+            </motion.div> */}
 
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
@@ -62,7 +62,7 @@ export function HeroSection() {
               transition={{ delay: 0.4 }}
               className="text-2xl md:text-3xl lg:text-4xl text-muted-foreground mb-6"
             >
-              Fullstack Developer
+              Full Stack Engineer
             </motion.h2>
 
             <motion.p

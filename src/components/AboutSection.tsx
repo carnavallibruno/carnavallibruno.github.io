@@ -54,7 +54,7 @@ export function AboutSection() {
               transition={{ duration: 0.6, delay: 0.2 }}
             >
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                I'm a Software Engineer with over 4 years of professional
+                I'm a Full Stack Engineer with over 4 years of professional
                 experience, currently working at{" "}
                 <span className="text-foreground font-medium">
                   DBServices Portugal

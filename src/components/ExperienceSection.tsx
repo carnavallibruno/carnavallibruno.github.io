@@ -5,7 +5,7 @@ import { Briefcase, Calendar, CheckCircle2 } from "lucide-react";
 
 const experiences = [
   {
-    title: "Fullstack Engineer",
+    title: "Full Stack Engineer",
     company: "DBServices Portugal",
     period: "Nov 2025 – Present",
     location: "Remote",
