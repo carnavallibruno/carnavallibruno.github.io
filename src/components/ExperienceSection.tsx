@@ -7,13 +7,25 @@ const experiences = [
   {
     title: "Full Stack Engineer",
     company: "DBServices Portugal",
-    period: "Nov 2025 – Present",
+    period: "Dec 2025 – Present",
     location: "Remote",
     highlights: [
       "Refactored the entire permission and security layer of a production application, resolving critical access control discrepancies",
       "Designed and executed database schema migrations to support evolving application features while ensuring data integrity",
       "Built an AI-powered rendering feature enabling real-time visualization from user-uploaded images",
       "Integrated the platform with an external ERP system (Focco Lojas) for seamless store-operations data sync",
+    ],
+  },
+  {
+    title: "Freelance Web Developer",
+    company: "Phoenix Special Colors",
+    period: "Nov 2025 – Present",
+    location: "Remote",
+    highlights: [
+      "Designed, built, and deployed an e-commerce website from scratch as the sole developer, including domain setup and ongoing maintenance",
+      "Built a responsive catalog of 600+ paint options, organized for easy browsing on any device",
+      "Implemented a shopping cart with WhatsApp-integrated checkout, sending orders directly to the sales team",
+      "Added downloadable catalogs and flyers (PDFs) and a customer showcase gallery featuring products painted with the company's paints",
     ],
   },
   {
@@ -26,7 +38,6 @@ const experiences = [
       "Reduced build time by 99% (1h50m → 10s) for AWS' Simple CMS project by optimizing Webpack and CI/CD pipelines",
       "Spearheaded TDD adoption achieving 100% test coverage and reducing post-release bugs by 80%",
       "Redesigned checkout flow for Enerpac leading to 33% increase in monthly revenue",
-      "Recognized as Employee of the Month (Jul 2024)",
     ],
   },
   {

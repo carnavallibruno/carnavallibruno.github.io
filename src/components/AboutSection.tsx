@@ -43,7 +43,7 @@ export function AboutSection() {
             About <span className="glow-text">Me</span>
           </h2>
           <p className="text-muted-foreground text-center max-w-2xl mx-auto mb-16">
-            A passionate developer crafting digital experiences
+            A driven developer crafting well-built digital experiences
           </p>
 
           <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -59,12 +59,15 @@ export function AboutSection() {
                 <span className="text-foreground font-medium">
                   DBServices Portugal
                 </span>{" "}
-                where I'm building modern applications with React and NestJS for{" "}
-                <span className="text-primary">Todeschini</span>. Previously at
-                Compass.UOL, I contributed to major projects for clients like
+                where I'm building modern applications with NextJS and NestJS
+                for <span className="text-primary">Todeschini</span>. Previously
+                at Compass.UOL, I contributed to major projects for clients like
                 <span className="text-primary"> Yamaha USA</span>,{" "}
                 <span className="text-primary">AWS</span>, and{" "}
-                <span className="text-primary">Enerpac</span>.
+                <span className="text-primary">Enerpac</span>. On the side, I
+                design and maintain the e-commerce website for{" "}
+                <span className="text-primary">Phoenix Special Colors</span>, a
+                specialty paint company.
               </p>
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
                 My passion lies in creating high-performance, user-centric web
@@ -75,7 +78,11 @@ export function AboutSection() {
                 <span className="text-foreground font-medium"> Node.js</span>,
                 and
                 <span className="text-foreground font-medium"> SQL</span> with a
-                strong foundation in Test-Driven Development and CI/CD
+                strong foundation in{" "}
+                <span className="text-foreground font-medium">
+                  Test-Driven Development
+                </span>{" "}
+                and <span className="text-foreground font-medium">CI/CD</span>{" "}
                 practices.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
