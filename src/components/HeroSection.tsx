@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowDown, Download, Sparkles } from "lucide-react";
 import profileImage from "@/assets/profile.jpg";
-import resumePdf from "@/assets/Bruno_Carnavalli_Software_Engineer.pdf";
+import resumePdf from "@/assets/Bruno_Carnavalli_Full_Stack_Engineer.pdf";
 
 export function HeroSection() {
   return (
@@ -92,7 +92,7 @@ export function HeroSection() {
               </motion.a>
               <motion.a
                 href={resumePdf}
-                download="Bruno_Carnavalli_Software_Engineer.pdf"
+                download="Bruno_Carnavalli_Full_Stack_Engineer.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg glass glass-hover font-medium"
